@@ -1,26 +1,22 @@
-## Hello, I'm Michael.
+# Hello, I'm Michael.
 
-I am an autistic technical writer. I write documentation for developers and security teams: how-to guides, API references, runbooks, and security reports.
+I am a technical writer. I turn complex systems into clear written steps, templates, and decision records that people can follow the first time.
 
-Because I am autistic, I communicate best in writing. That shapes how I work, and I believe it makes my work better: written briefs, written questions, written feedback, and a clear record of every decision. I test every step myself before I hand anything over, and every piece I deliver comes with a change log.
+I am autistic, and I say so up front because it is part of why my work is good. I do my best work in long, focused stretches of time. I test every step myself before I hand anything over, and every piece I deliver comes with a change log.
 
-Before this, I worked in the finance industry. I have been writing Python since 2020. I am currently working through PortSwigger's Web Security Academy, and I practice on OWASP Juice Shop in my own training lab. I only test systems I have written permission to test.
+### Where I come from
 
-### What I'm building
+I spent seven years in client operations in the finance industry, fully remote since 2020. I started as a temp, earned a staff position, and was promoted twice, once into a role created for me.
 
-My portfolio, one finished piece at a time:
+I earned a Treehouse TechDegree in Python Development in 2020. I am working through PortSwigger's Web Security Academy, and I practice on OWASP Juice Shop in my own training lab.
 
-1. A quickstart guide
-2. An API reference
-3. A runbook
-4. A security report from my own Juice Shop lab
+### My portfolio
 
-### Working with me
+One finished piece at a time:
 
-- I answer every message within one business day.
-- I work asynchronously, in writing.
-- If a call is needed, I kindly ask for the agenda in writing beforehand.
+- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)**: Formula 1 race data (1950–2024) goes into a SQLite database, then becomes charts, in Python. One command runs everything, and the README walks you through it.
+
+Next up: a quickstart guide, an API reference, a runbook, and a security report from my own Juice Shop lab.
+
 
 Thank you for stopping by.
-
-Email: mikeydinsmore@gmail.com
