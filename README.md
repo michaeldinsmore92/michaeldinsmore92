@@ -1,22 +1,32 @@
-# Hello, I'm Michael.
+# Hello, I'm Michael! 👋
 
-I am a technical writer. I turn complex systems into clear written steps, templates, and decision records that people can follow the first time.
+I'm a technical writer and a Python developer, and I love both. I turn complex systems into clear written steps that people can follow the first time, and I build the Python tools behind them.
 
 I am autistic, and I say so up front because it is part of why my work is good. I do my best work in long, focused stretches of time. I test every step myself before I hand anything over, and every piece I deliver comes with a change log.
 
 ### Where I come from
 
-I spent seven years in client operations in the finance industry, fully remote since 2020. I started as a temp, earned a staff position, and was promoted twice, once into a role created for me.
-
-I earned a Treehouse TechDegree in Python Development in 2020. I am working through PortSwigger's Web Security Academy, and I practice on OWASP Juice Shop in my own training lab.
+I started as a "temp." Seven years later, I had earned a staff position and two promotions, including a role the firm created just for me. I was trusted to train new employees on multiple occasions. That was my run in client operations in the finance industry, fully remote since 2020 and always on the rise.
 
 ### My portfolio
 
-One finished piece at a time:
+- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)** 🏎️: 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything.
+- **More Python on the way:** a Django budget tracker, a store inventory app, a Flask learning journal, and a small REST API, each getting a fresh polish before it goes public.
+- **Web security:** I'm working through PortSwigger's Web Security Academy and practicing on OWASP Juice Shop in my own lab, on the road to penetration testing. I love the hunt.
 
-- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)**: Formula 1 race data (1950–2024) goes into a SQLite database, then becomes charts, in Python. One command runs everything, and the README walks you through it.
+Next up for writing: a quickstart guide, an API reference, a runbook, and a security report from my own Juice Shop lab.
 
-Next up: a quickstart guide, an API reference, a runbook, and a security report from my own Juice Shop lab.
+### My toolbox
 
+| Area | Tools |
+|---|---|
+| Writing | Markdown, quickstarts, how-to guides, runbooks, READMEs, release notes |
+| Python | Flask, Django, pandas, matplotlib, SQLite, REST APIs, automation |
+| Data | SQL, Tableau, Excel |
+| Systems | Linux and Bash, macOS, Docker, Git and GitHub, Xcode |
+| Security | PortSwigger Web Security Academy, OWASP Juice Shop, Nmap |
+| Accessibility | WCAG 2.2, W3C COGA |
 
-Thank you for stopping by.
+I hold a Treehouse TechDegree in Python Development (2020).
+
+Thank you for stopping by!
