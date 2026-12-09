@@ -18,7 +18,8 @@ I started as a "temp." Seven years later, I had earned a staff position and two 
 **Python projects**
 
 - [F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer): 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything, and one more draws any team's history.
-- **More on the way:** a Django budget tracker, a store inventory app, a Flask learning journal, and a small REST API, each getting a fresh polish before it goes public.
+- [Learning Journal](https://github.com/michaeldinsmore92/flask-learning-journal): a Flask app I first built in 2020 and rebuilt in 2026, with tags, search, logins, 31 tests, and a [beginner's user guide](https://github.com/michaeldinsmore92/flask-learning-journal/blob/main/docs/USER_GUIDE.md). I built it to meet WCAG 2.2 at level AA.
+- **More on the way:** a Django budget tracker, a store inventory app, and a small REST API, each getting a fresh polish before it goes public.
 
 **Security**
 
