@@ -10,17 +10,27 @@ I started as a "temp." Seven years later, I had earned a staff position and two 
 
 ### My portfolio
 
-- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)**: 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything.
-- **More Python on the way:** a Django budget tracker, a store inventory app, a Flask learning journal, and a small REST API, each getting a fresh polish before it goes public.
-- **Web security:** I'm working through PortSwigger's Web Security Academy and practicing on OWASP Juice Shop in my own lab, on the road to penetration testing. I love the hunt.
+**Writing samples**
 
-Next up for writing: a quickstart guide, an API reference, a runbook, and a security report from my own Juice Shop lab.
+- [Run Your Own AI Chat on Your Mac with LM Studio](https://github.com/michaeldinsmore92/lm-studio-quickstart): my five-page quickstart for anyone who uses AI chat and wants to try it on their own computer, privately. No technical background needed.
+- [Explore 75 Years of Formula 1](https://github.com/michaeldinsmore92/f1_data_analyzer/blob/main/docs/USER_GUIDE.md): the user guide for my F1 Data Analyzer. It takes someone who has never opened Terminal from installing Python all the way to asking the data their own questions. There's a [PDF version](https://github.com/michaeldinsmore92/f1_data_analyzer/blob/main/docs/F1_Data_Analyzer_User_Guide.pdf) too.
+
+**Python projects**
+
+- [F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer): 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything, and one more draws any team's history.
+- **More on the way:** a Django budget tracker, a store inventory app, a Flask learning journal, and a small REST API, each getting a fresh polish before it goes public.
+
+**Security**
+
+- I'm working through PortSwigger's Web Security Academy and practicing on OWASP Juice Shop in my own lab, on the road to penetration testing. I love the hunt.
+
+Next up for writing: an API reference, a runbook, and a security report from my own Juice Shop lab.
 
 ### My toolbox
 
 | Area | Tools |
 |---|---|
-| Writing | Markdown, quickstarts, how-to guides, runbooks, READMEs, release notes |
+| Writing | Markdown, quickstarts, user guides, how-to guides, runbooks, READMEs, release notes |
 | Python | Flask, Django, pandas, matplotlib, SQLite, REST APIs, automation |
 | Data | SQL, Tableau, Excel |
 | Systems | Linux and Bash, macOS, Docker, Git and GitHub, Xcode |
