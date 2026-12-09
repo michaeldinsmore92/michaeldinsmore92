@@ -1,4 +1,4 @@
-# Hello, I'm Michael! 👋
+# Hello, I'm Michael!
 
 I'm a technical writer and a Python developer, and I love both. I turn complex systems into clear written steps that people can follow the first time, and I build the Python tools behind them.
 
@@ -10,7 +10,7 @@ I started as a "temp." Seven years later, I had earned a staff position and two 
 
 ### My portfolio
 
-- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)** 🏎️: 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything.
+- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer)**: 75 seasons of Formula 1 race data go into a SQLite database and come out as charts. One command runs everything.
 - **More Python on the way:** a Django budget tracker, a store inventory app, a Flask learning journal, and a small REST API, each getting a fresh polish before it goes public.
 - **Web security:** I'm working through PortSwigger's Web Security Academy and practicing on OWASP Juice Shop in my own lab, on the road to penetration testing. I love the hunt.
 
