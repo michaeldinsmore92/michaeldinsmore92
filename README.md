@@ -22,6 +22,7 @@ Every how-to I publish follows what I call the Charted Method. You get the Chart
 
 **Python projects**
 
+- [Townland (a guided visit)](https://michaeldinsmore92.github.io/townland-demo/): Townland is the home app I designed for autistic adults and the people they share a home with. Python keeps the rules, an AI helper named George keeps the words, and all of it runs privately at home. This short visit shows four ideas from it with a made-up family, and you can run the [Python lane](https://github.com/michaeldinsmore92/townland-demo/blob/main/milk_run.py) yourself.
 - [F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer): 75 seasons of Formula 1 race data go into a SQLite database and come back out as charts. One command runs everything, and one more draws any team's history.
 - [Learning Journal](https://github.com/michaeldinsmore92/flask-learning-journal): a Flask app I first built in 2020 and rebuilt in 2026, with tags, search, logins, 31 tests, and a [beginner's user guide](https://github.com/michaeldinsmore92/flask-learning-journal/blob/main/docs/USER_GUIDE.md). I built it to meet WCAG 2.2 at level AA.
 - **More on the way:** a Django budget tracker, a store inventory app, and a small REST API, each getting a fresh polish before it goes public.
